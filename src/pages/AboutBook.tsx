@@ -2,14 +2,14 @@ import ScrollReveal from "../components/ScrollReveal";
 import combatScene from "@/assets/combat-scene.jpg";
 
 const timelineEvents = [
-  { date: "March 4, 1970", event: "Mitchell arrives in Vietnam — 355 days and a wake-up", days: "355" },
+  { date: "March 4, 1970", event: "Mitchell arrives in Vietnam — 365 days and a wake-up", days: "365" },
   { date: "April 22, 1970", event: "First Earth Day celebrated across America", days: "306" },
-  { date: "April 30, 1970", event: "Nixon announces Cambodia invasion", days: "298" },
-  { date: "May 4, 1970", event: "Kent State Massacre — 4 students killed by National Guard", days: "294" },
-  { date: "May 15, 1970", event: "Jackson State killings — 2 students killed", days: "283" },
-  { date: "September 18, 1970", event: "Jimi Hendrix dies at 27", days: "157" },
-  { date: "October 4, 1970", event: "Janis Joplin dies at 27", days: "141" },
-  { date: "January 1971", event: "Mitchell sees the light, kisses the ground", days: "0" },
+  { date: "April 30, 1970", event: "President Nixon announces the Cambodia invasion", days: "298" },
+  { date: "May 4, 1970", event: "Kent State shootings — four students killed by the National Guard", days: "294" },
+  { date: "May 15, 1970", event: "Jackson State shootings — two students killed", days: "283" },
+  { date: "September 18, 1970", event: "Musician Jimi Hendrix dies at age 27", days: "157" },
+  { date: "October 4, 1970", event: "Singer Janis Joplin dies at age 27", days: "141" },
+  { date: "January 1971", event: "Mitchell returns home — sees the light, kisses the ground", days: "0" },
 ];
 
 const AboutBook = () => {
@@ -29,7 +29,7 @@ const AboutBook = () => {
               About The Book
             </h1>
             <p className="font-stencil text-xl text-khaki tracking-widest">
-              A Docu-Novel of the Vietnam War
+              A docu- novel of the Vietnam war
             </p>
           </ScrollReveal>
         </div>
@@ -42,16 +42,13 @@ const AboutBook = () => {
             <h2 className="font-stencil text-3xl text-primary mb-8">The Story</h2>
             <div className="space-y-5 text-foreground/80 font-mono text-sm leading-relaxed">
               <p>
-                "See The Light, Kiss The Ground" is a captivating account of one man's experience during the Vietnam War, blending both real and fictional elements into a powerful narrative. The protagonist, Mitchell, alongside his comrades, navigates the brutal terrain of the war in 1970.
+                See the Light, Kiss the Ground follows Staff Sergeant Mike Mitchell and the men around him during the Vietnam War in 1970. Through Mitchell’s experiences, readers see the demanding reality of infantry life, long patrols through dense jungle, the constant threat of hidden dangers, and the reliance soldiers place on the men beside them.
               </p>
               <p>
-                The book's innovative "docu-novel" structure alternates between Mitchell's combat narrative and "Elsewhere That Day" chapters documenting what happened on the same dates: Nixon's Cambodia invasion, the Kent State massacre, the Jackson State killings, Apollo 13's drama, Earth Day's birth, Muhammad Ali's return to boxing, and the deaths of Janis Joplin and Jimi Hendrix.
+                The book is written as a docu-novel and combines Mitchell’s combat narrative with “Elsewhere That Day” chapters that describe real historical events unfolding at the same time. While soldiers operate in the jungles of Vietnam, the world back home is shaped by moments such as the Cambodia invasion, the Kent State and Jackson State shootings, the My Lai trial, and other events that defined the era.
               </p>
               <p>
-                The contrast is devastating. While Mitchell's platoon sweats through elephant grass hunting for tripwires, college students protest the war. While his buddies bleed out waiting for dustoff helicopters, Americans watch Patton in air-conditioned theaters. The juxtaposition shows the profound disconnect between those fighting the war and those living normal lives back home.
-              </p>
-              <p>
-                This isn't sanitized war fiction. Andrews writes with the authority of someone who was there, drawing from 41 letters he sent home during his tour and 65 pages of notes written immediately after returning. The details are vivid because they're real.
+                This structure highlights the distance between those fighting the war and the society watching it from afar. The story captures both the daily realities faced by soldiers in the field and the larger historical moment that surrounded their experience. Drawing from the author’s own service and the letters he sent home during his tour, the novel presents a grounded portrayal of the Vietnam War that focuses on the men who served, the challenges they faced, and the memories that followed them long after their tour ended.
               </p>
             </div>
           </ScrollReveal>
@@ -64,15 +61,15 @@ const AboutBook = () => {
           <ScrollReveal>
             <h2 className="font-stencil text-3xl text-primary mb-12 text-center">Field Report</h2>
           </ScrollReveal>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
             {[
-              { label: "Chapters", value: "57" },
-              { label: "Pages", value: "~650" },
-              { label: "Words", value: "~200,000" },
-              { label: "Years to Write", value: "8+" },
+              { label: "CHAPTERS", value: "57" },
+              { label: "PAGES", value: "435" },
+              { label: "WORDS", value: "154,000" },
+              { label: "YEARS OF RESEARCH AND WRITING", value: "8+" },
             ].map((item, i) => (
               <ScrollReveal key={item.label} delay={i * 0.1}>
-                <div className="text-center p-6 bg-card border border-border">
+                <div className="h-full text-center p-6 bg-card border border-border flex flex-col justify-center">
                   <p className="font-stencil text-4xl text-accent mb-2">{item.value}</p>
                   <p className="text-muted-foreground font-stencil text-sm tracking-wider">{item.label}</p>
                 </div>
@@ -87,7 +84,7 @@ const AboutBook = () => {
         <div className="max-w-3xl mx-auto px-4">
           <ScrollReveal>
             <h2 className="font-stencil text-3xl text-primary mb-12 text-center">
-              The Countdown
+              THE COUNTDOWN
             </h2>
           </ScrollReveal>
 
@@ -103,11 +100,10 @@ const AboutBook = () => {
                     <div className="absolute left-3 sm:left-7 top-1.5 w-3 h-3 bg-accent border border-accent rounded-full" />
 
                     <div className="military-border p-4 bg-card">
-                      <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
-                        <span className="font-stencil text-sm text-accent whitespace-nowrap">
-                          Days Left: {item.days}
-                        </span>
-                        <span className="text-dust text-xs font-mono">{item.date}</span>
+                      <div>
+                        <p className="font-stencil text-sm text-accent">
+                          DAYS LEFT: {item.days} {item.date}
+                        </p>
                       </div>
                       <p className="text-foreground/80 font-mono text-sm mt-2">{item.event}</p>
                     </div>
@@ -124,15 +120,27 @@ const AboutBook = () => {
         <div className="max-w-4xl mx-auto px-4">
           <ScrollReveal>
             <h2 className="font-stencil text-3xl text-primary mb-12 text-center">
-              Core Themes
+              CORE THEMES
             </h2>
           </ScrollReveal>
           <div className="grid sm:grid-cols-2 gap-6">
             {[
-              { title: "The Randomness of Death", desc: "Survival often depended on luck, not skill. This randomness haunts survivors with existential questions about why they lived." },
-              { title: "Moral Injury Beyond PTSD", desc: "Not just trauma from what you experienced, but the spiritual wound from what you did, who you became, the fact you survived when others didn't." },
-              { title: "Brotherhood Under Fire", desc: "The only certainty in chaos is the soldier beside you. Combat creates bonds normal life can't match." },
-              { title: "The Impossibility of Telling It", desc: "Letters home sanitize. The truth seems unspeakable. Some experiences resist telling until time and craft align." },
+              {
+                title: "THE RANDOMNESS OF COMBAT",
+                desc: "In Vietnam, outcomes mostly came down to chance. A patrol could change in an instant, leaving soldiers to wrestle with why one man returned while another did not."
+              },
+              {
+                title: "THE AFTERMATH OF WAR",
+                desc: "Combat leaves questions that follow soldiers long after the tour ends. The memories of what happened in the field remain part of the life that comes afterward."
+              },
+              {
+                title: "BROTHERHOOD IN THE FIELD",
+                desc: "In the jungle, soldiers rely on the men beside them. Shared danger and long patrols create bonds that few experiences outside combat can match."
+              },
+              {
+                title: "THE CHALLENGE OF TELLING THE STORY",
+                desc: "Letters sent home rarely captured the full reality of war. For many veterans, it takes years and sometimes decades before the experiences can be put into words."
+              },
             ].map((theme, i) => (
               <ScrollReveal key={theme.title} delay={i * 0.1}>
                 <div className="p-6 bg-card border border-border">

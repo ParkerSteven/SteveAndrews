@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { FaFacebook, FaInstagram, FaTiktok, FaPinterest } from "react-icons/fa"; // Importing the icons
 
 const Footer = () => {
   return (
@@ -30,6 +31,20 @@ const Footer = () => {
           </div>
         </div>
         <div className="section-divider mt-8 mb-4" />
+        <div className="flex justify-center space-x-4 mb-4">
+          <a href="https://www.facebook.com/seethelightkisstheground" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+            <FaFacebook size={24} />
+          </a>
+          <a href="https://www.instagram.com/seethelightkisstheground/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+            <FaInstagram size={24} />
+          </a>
+          <a href="https://www.tiktok.com/@seethelightk1sstheground" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+            <FaTiktok size={24} />
+          </a>
+          <a href="https://pin.it/6KTYCDkex" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+            <FaPinterest size={24} />
+          </a>
+        </div>
         <p className="text-center text-muted-foreground text-xs">
           © {new Date().getFullYear()} Steve Andrews. All rights reserved.
         </p>

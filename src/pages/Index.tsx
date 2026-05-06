@@ -57,7 +57,9 @@ const Index = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <a
-              href="#order"
+              href="https://www.amazon.com/dp/B0GRWS499J"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-block px-8 py-3 bg-accent text-accent-foreground font-stencil text-lg tracking-wider hover:bg-rust-light transition-colors duration-300"
             >
               Order The Book
@@ -127,13 +129,16 @@ const Index = () => {
               </h2>
               <div className="space-y-4 text-foreground/80 font-mono text-sm leading-relaxed">
                 <p>
-                  Staff Sergeant Mike Mitchell arrives in Vietnam on March 4, 1970, with 355 days left on his tour and raw terror in his gut. He's 21 years old and completely unprepared for what awaits in the triple-canopy jungle.
+                  Staff Sergeant Mike Mitchell arrives in Vietnam in March 1970 with 365 days left on his tour and the uneasy awareness that nothing has prepared him for what lies ahead. At twenty-two years old, he steps into the uncertainty of war as a newly promoted non-commissioned officer, soon bound for the dense triple-canopy jungles where infantrymen fight day by day.
                 </p>
                 <p>
-                  Through Mitchell's eyes, readers experience the brutal reality of infantry life: humping 70-pound packs through suffocating heat, setting ambushes in pitch-black darkness, and counting down every excruciating day until going home.
+                  Through Mitchell’s experiences, readers witness the demanding reality of infantry life, long patrols in oppressive heat, seventy-pound packs digging into shoulders, ambushes set in darkness, and the constant tension of moving through terrain where a single hidden tripwire can change everything.
                 </p>
                 <p>
-                  This innovative docu-novel alternates between Mitchell's combat narrative and real historical events—Nixon's Cambodia invasion, the Kent State massacre, the My Lai trial—showing the devastating disconnect between war zone and home front.
+                  Structured as a docu-novel, <em>See the Light, Kiss the Ground</em> shifts between Mitchell’s story and the major historical events unfolding during the same period. While soldiers struggle through the jungles of Vietnam, the world back home is marked by moments such as the Cambodia invasion, the Kent State shootings, and the My Lai trial.
+                </p>
+                <p>
+                  The result is a grounded portrayal of the Vietnam War from the perspective of the men who fought it and captured the brotherhood formed in the field, the uncertainty of each mission, and the difficult realities soldiers carried with them when their tour finally ended.
                 </p>
               </div>
               <Link
@@ -158,12 +163,30 @@ const Index = () => {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: "Brotherhood Under Fire", desc: "The unbreakable bonds forged in combat—the only certainty in chaos is the soldier beside you." },
-              { title: "Moral Injury", desc: "Beyond PTSD—the spiritual wound of killing, surviving, and questioning everything you've done." },
-              { title: "The Randomness of Death", desc: "Survival depended on luck, not skill. The soldier next to you catches the bullet. You don't." },
-              { title: "Youth Stolen", desc: "At 21, Mitchell should be in college. Instead, he's fighting in jungles 8,000 miles from home." },
-              { title: "The Disconnect", desc: "While soldiers fight for survival, America protests, watches movies, and celebrates Earth Day." },
-              { title: "The Futility", desc: "By 1970, most soldiers knew the war was lost. They fought anyway, knowing each death was more pointless." },
+              {
+                title: "BROTHERHOOD IN THE FIELD",
+                desc: "In the jungle, soldiers depend on each other for everything. Trust forms quickly between men who patrol together, share danger, and face the same uncertain tomorrow."
+              },
+              {
+                title: "THE MORAL WEIGHT OF WAR",
+                desc: "Combat leaves questions that do not end when the shooting stops. For Mitchell and the men beside him, the memories of what happened in the field remain long after the tour is over."
+              },
+              {
+                title: "THE RANDOMNESS OF COMBAT",
+                desc: "In Vietnam, fate could change in an instant. One soldier steps forward and continues walking, another never makes it home. War rarely follows logic or fairness."
+              },
+              {
+                title: "YOUTH INTERRUPTED",
+                desc: "At twenty-two, Mike Mitchell should be beginning adult life at home. Instead, he finds himself carrying a rifle through jungles thousands of miles away."
+              },
+              {
+                title: "THE WAR AND THE HOME FRONT",
+                desc: "While soldiers move through the jungles of Vietnam, life in America continues. Protests, political decisions, and cultural events unfold far from the men fighting the war."
+              },
+              {
+                title: "A WAR NEARING ITS END",
+                desc: "By 1970 many soldiers sensed the conflict was winding down, yet the danger remained. Patrols continued, missions went forward, and each day still carried real consequences."
+              },
             ].map((theme, i) => (
               <ScrollReveal key={theme.title} delay={i * 0.1}>
                 <div className="p-6 bg-card border border-border hover:border-olive-light transition-colors duration-300">
@@ -181,14 +204,13 @@ const Index = () => {
         <div className="max-w-3xl mx-auto px-4 text-center">
           <ScrollReveal>
             <h2 className="font-stencil text-3xl sm:text-4xl text-primary mb-6">
-              355 Days and a Wake-Up
+              365 Days and a Wake-Up
             </h2>
             <p className="text-secondary-foreground/80 font-mono text-sm leading-relaxed mb-8">
-              Available in trade paperback, eBook, and audiobook. 
-              57 chapters. 650 pages. One soldier's truth, 50 years in the making.
+              The moment a soldier arrived in Vietnam, the countdown began: 365 days left on a one-year tour. In <em>See the Light, Kiss the Ground</em>, readers follow Staff Sergeant Mike Mitchell through the long months of 1970 as he moves from the uncertainty of arrival into the demanding reality of infantry life in the jungle.
             </p>
             <a
-              href="https://www.amazon.com"
+              href="https://www.amazon.com/dp/B0GRWS499J"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block px-10 py-4 bg-accent text-accent-foreground font-stencil text-xl tracking-wider hover:bg-rust-light transition-colors duration-300"

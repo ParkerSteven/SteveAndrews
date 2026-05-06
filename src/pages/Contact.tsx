@@ -10,10 +10,36 @@ const Contact = () => {
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
+    setError(null);
+    setSubmitting(true);
+
+    try {
+      const response = await fetch("/mail.php", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        setSubmitted(true);
+        setFormData({ name: "", email: "", subject: "", message: "" });
+      } else {
+        setError(result.message || "Unable to send your message. Please try again later.");
+      }
+    } catch (err) {
+      setError("Unable to send your message. Please try again later.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -23,10 +49,10 @@ const Contact = () => {
         <div className="relative z-10 text-center px-4">
           <ScrollReveal>
             <h1 className="font-stencil text-5xl sm:text-7xl text-primary text-shadow-war mb-4">
-              Contact
+              Want to be in touch?
             </h1>
             <p className="font-stencil text-xl text-khaki tracking-widest">
-              Get In Touch
+              Fill the form
             </p>
           </ScrollReveal>
         </div>
@@ -48,6 +74,12 @@ const Contact = () => {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
+                  {error ? (
+                    <div className="rounded-lg border border-destructive/30 bg-destructive/5 p-4 text-sm text-destructive">
+                      {error}
+                    </div>
+                  ) : null}
+
                   {[
                     { name: "name" as const, label: "Name", type: "text" },
                     { name: "email" as const, label: "Email", type: "email" },
@@ -86,9 +118,10 @@ const Contact = () => {
                   </div>
                   <button
                     type="submit"
-                    className="w-full py-3 bg-accent text-accent-foreground font-stencil text-lg tracking-wider hover:bg-rust-light transition-colors duration-300"
+                    disabled={submitting}
+                    className="w-full py-3 bg-accent text-accent-foreground font-stencil text-lg tracking-wider hover:bg-rust-light transition-colors duration-300 disabled:cursor-not-allowed disabled:opacity-60"
                   >
-                    Send Message
+                    {submitting ? "Sending…" : "Send Message"}
                   </button>
                 </form>
               )}
